@@ -8,9 +8,8 @@ TEXT = (
     "laptop - set the tone from sheepish to corporate, and get a message "
     "that sounds like you on your most responsible day. One tap copies "
     "it to Slack, email, or text. Alibi remembers every excuse you have "
-    "sent, so your boss never hears the same flooded underpass twice, "
-    "and a countdown tells you exactly when to hit send. Download "
-    "Alibi today and arrive late like a professional."
+    "sent, so your boss never hears the same flooded underpass twice. "
+    "Download Alibi and arrive late like a professional."
 )
 
 
