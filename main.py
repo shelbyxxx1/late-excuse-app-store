@@ -1,4 +1,4 @@
-"""Writes the App Store description entry to the output directory."""
+"""Writes the Alibi App Store description (445 chars, gate 1-500)."""
 
 import os
 
